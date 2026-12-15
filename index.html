@@ -465,12 +465,14 @@
       text-transform: uppercase;
       color: var(--bone);
       text-decoration: none;
-      opacity: 0.45;
-      transition: opacity 0.2s, color 0.2s;
+      opacity: 0.9;
+      border: 1px solid rgba(232,226,212,0.45);
+      padding: 7px 14px;
+      transition: opacity 0.2s, color 0.2s, border-color 0.2s, background 0.2s;
       text-shadow: 0 1px 8px rgba(0,0,0,0.9);
       white-space: nowrap;
     }
-    .show-link:hover { opacity: 1; color: var(--oxblood); }
+    .show-link:hover { opacity: 1; color: #ffffff; border-color: var(--oxblood); background: rgba(139,26,26,0.18); }
     .show-link.is-tba {
       opacity: 0.2;
       pointer-events: none;
@@ -1070,7 +1072,7 @@ const sectionMidpoints = {
         <div class="show-meta">${s.venue} · ${s.city}</div>
       </div>
       ${s.url
-        ? `<a class="show-link" href="${s.url}" target="_blank" rel="noopener">Tickets →</a>`
+        ? `<a class="show-link" href="${s.url}" target="_blank" rel="noopener">Buy Tickets</a>`
         : ``}
     </div>
   `).join('');
