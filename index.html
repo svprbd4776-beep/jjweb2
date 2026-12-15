@@ -458,6 +458,8 @@
     }
 
     .show-link {
+      display: inline-block;
+      width: fit-content;
       font-family: var(--font-condensed);
       font-size: 11px;
       font-weight: 600;
@@ -703,7 +705,7 @@
         gap: 0 12px;
         padding: 8px 0;
       }
-      .show-link { display: inline-block; grid-column: 2; margin-top: 3px; opacity: 0.85; font-size: 10px; }
+      .show-link { display: inline-block; grid-column: 2; justify-self: start; width: fit-content; margin-top: 3px; opacity: 0.9; font-size: 10px; padding: 5px 10px; }
       .show-venue { font-size: 14px; }
       .show-date { font-size: 15px; }
       .show-meta { margin-top: 2px; font-size: 9px; }
