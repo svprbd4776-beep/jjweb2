@@ -554,6 +554,7 @@
       margin-bottom: 22px;
     }
     .about-body p:last-child { margin-bottom: 0; }
+    .about-body strong { font-weight: 700; color: #ffffff; }
     .about-body em {
       font-style: normal;
       color: var(--bone);
@@ -835,7 +836,11 @@
     <div class="sec-label"><span class="num">04</span>Booking</div>
     <div class="booking-inner">
       <div class="avail-list" id="availList"></div>
-      <a class="booking-cta" id="bookingCta" href="#">Inquire →</a>
+      <a class="booking-cta" id="bookingCta" href="#">Inquire</a>
+      <div style="margin-top:22px; display:flex; flex-direction:column; gap:14px; align-items:flex-start;">
+        <a class="booking-cta" href="Joey_Joseph_EPK_2026.pdf" download>Download EPK</a>
+        <a class="booking-cta" href="https://www.instagram.com/thesoulprince" target="_blank" rel="noopener">Instagram @thesoulprince</a>
+      </div>
     </div>
   </div>
 
@@ -914,7 +919,7 @@ const CONFIG = {
 
   about: {
     bio: [
-      'Joey Joseph is a New York singer, multi-instrumentalist, and composer. He hosts <em>Late Night Sessions</em> — a weekly R&B and Soul residency located in NoLita.',
+      'Joey Joseph is a New York singer, multi-instrumentalist, and composer. He hosts <strong>Late Night Sessions</strong>, a weekly R&B and Soul residency in NoLita, and <strong>The Ghostlight Sessions</strong>, every Tuesday at The Russian Samovar in the Theater District.',
       'Outside of his residencies and shows, he scores for film and television under Nocturne Scoring Studios, and keeps a small studio of private students.',
     ],
   },
